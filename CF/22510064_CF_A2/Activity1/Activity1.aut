@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2026/02/20 20:46:01 (IST)</CreatedDate>
+  <ModifiedDate>2026/02/20 20:46:03 (IST)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.22.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.22.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>activity1_20260220_204601</Name>
+    <DisplayName>Activity1</DisplayName>
+    <Number>Activity1</Number>
+    <Examiner>Parshwa</Examiner>
+    <ExaminerPhone>1234567890</ExaminerPhone>
+    <ExaminerEmail>case@gmail.com</ExaminerEmail>
+    <CaseNotes/>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>

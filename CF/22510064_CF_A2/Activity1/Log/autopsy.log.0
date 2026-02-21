@@ -1,0 +1,962 @@
+2026-02-20 20:46:03.44 org.sleuthkit.autopsy.centralrepository.datamodel.RdbmsCentralRepo upgradeSchema
+INFO: Central Repository is up to date
+2026-02-20 20:46:03.488 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Starting local Solr SOLR8 server
+2026-02-20 20:46:03.493 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-02-20 20:46:03.493 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Local Solr SOLR8 server is already running
+2026-02-20 20:46:03.496 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-02-20 20:46:04.609 org.sleuthkit.autopsy.keywordsearch.Server$Collection <init>
+INFO: Using Solr document queue size = 30
+2026-02-20 20:46:05.176 org.sleuthkit.autopsy.imagegallery.PerCaseProperties getConfigSetting
+INFO: File did not exist. Created file [Image Gallery.properties]
+2026-02-20 20:46:05.43 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB setPragmas
+INFO: sqlite-jdbc version 3.49.1.0 loaded in native mode
+2026-02-20 20:46:05.647 org.sleuthkit.autopsy.casemodule.Case openAsCurrentCase
+INFO: Opened Activity1 (activity1_20260220_204601) in C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1 as the current case
+2026-02-20 20:46:06.951 org.sleuthkit.autopsy.corecomponents.DataContentViewerHex <init>
+INFO: Created HexView instance: org.sleuthkit.autopsy.corecomponents.DataContentViewerHex[,0,0,0x0,invalid,layout=javax.swing.GroupLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=java.awt.Dimension[width=100,height=58]]
+2026-02-20 20:46:07.897 org.sleuthkit.autopsy.contentviewers.MediaFileViewer <init>
+INFO: Created MediaView instance: org.sleuthkit.autopsy.contentviewers.MediaFileViewer[,0,0,0x0,invalid,layout=java.awt.CardLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-02-20 20:46:10.653 org.sleuthkit.autopsy.contentviewers.FileViewer <init>
+INFO: Created ApplicationContentViewer instance: org.sleuthkit.autopsy.contentviewers.FileViewer[,0,0,0x0,invalid,layout=javax.swing.OverlayLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-02-20 20:46:11.032 org.sleuthkit.autopsy.corecomponents.DataContentTopComponent <init>
+INFO: Created DataContentTopComponent instance: org.sleuthkit.autopsy.corecomponents.DataContentTopComponent[Data Content,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=256,maximumSize=,minimumSize=,preferredSize=]
+2026-02-20 20:46:11.23 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Cyber Triage Malware Scanner, version = 1.0.0
+2026-02-20 20:46:11.263 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Central Repository, version = 4.22.1
+2026-02-20 20:46:11.299 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Data Source Integrity, version = 4.22.1
+2026-02-20 20:46:11.331 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = DJI Drone Analyzer, version = 4.22.1
+2026-02-20 20:46:11.37 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Embedded File Extractor, version = 4.22.1
+2026-02-20 20:46:11.37 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Encryption Detection, version = 4.22.1
+2026-02-20 20:46:11.403 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Extension Mismatch Detector, version = 4.22.1
+2026-02-20 20:46:11.439 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = File Type Identification, version = 4.22.1
+2026-02-20 20:46:11.469 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Hash Lookup, version = 4.22.1
+2026-02-20 20:46:11.469 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Interesting Files Identifier, version = 4.22.1
+2026-02-20 20:46:11.509 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Android Analyzer (aLEAPP), version = 4.22.1
+2026-02-20 20:46:11.509 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = iOS Analyzer (iLEAPP), version = 4.22.1
+2026-02-20 20:46:11.554 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = PhotoRec Carver, version = 7.0
+2026-02-20 20:46:11.619 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Picture Analyzer, version = 4.22.1
+2026-02-20 20:46:11.682 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Plaso, version = 4.22.1
+2026-02-20 20:46:11.724 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Virtual Machine Extractor, version = 4.22.1
+2026-02-20 20:46:11.766 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = YARA Analyzer, version = 4.22.1
+2026-02-20 20:46:11.769 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Keyword Search, version = 4.22.1
+2026-02-20 20:46:11.769 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Email Parser, version = 4.22.1
+2026-02-20 20:46:11.774 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Recent Activity, version = 4.22.1
+2026-02-20 20:46:11.809 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = GPX Parser, version = 1.2
+2026-02-20 20:46:11.809 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = Android Analyzer, version = 4.22.1
+2026-02-20 20:46:13.198 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient createSSLContext
+INFO: Creating custom SSL context
+2026-02-20 20:46:13.198 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient getKeyManagers
+INFO: Using default algorithm to create trust store: SunX509
+2026-02-20 20:46:13.2 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient getTrustManagers
+INFO: Using default algorithm to create trust store: PKIX
+2026-02-20 20:46:13.339 com.basistech.df.cybertriage.autopsy.incidentoptions.CTSettings getAppDataLocalDirectory
+INFO: Application Data Path: C:\Users\Parshwa\AppData\Local\cybertriage
+2026-02-20 20:56:28.648 org.sleuthkit.autopsy.ingest.IngestMonitor$MonitorTimerAction logMonitoredRootDirectory
+INFO: Monitoring disk space of C:\
+2026-02-20 20:56:28.649 org.sleuthkit.autopsy.ingest.IngestManager startIngestJob
+INFO: Starting ingest job 0 at 1771601188649
+2026-02-20 20:56:28.653 org.sleuthkit.autopsy.ingest.IngestPipelinesConfiguration getInstance
+INFO: Creating ingest module loader instance
+2026-02-20 20:56:28.886 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer loadConfigFile
+INFO: Load successful
+2026-02-20 20:56:30.181 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-02-20 20:56:30.26 org.sleuthkit.autopsy.modules.yara.YaraIngestModule startUp
+INFO: YARA ingest module: No rule set was selected for this ingest job.
+2026-02-20 20:56:30.426 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Starting ingest job in file streaming mode (data source = 2020JimmyWilson.E01, data source object ID = 1, job ID = 0)
+2026-02-20 20:56:32.117 org.sleuthkit.autopsy.casemodule.AddImageTask runAddImageProcess
+WARNING: Non-critical error occurred adding image C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\2020JimmyWilson.E01
+org.sleuthkit.datamodel.TskDataException: Errors occurred while ingesting image 
+1. Cannot determine file system type (Sector offset: 34, Partition Type: Microsoft reserved partition) 
+
+	org.sleuthkit.datamodel.SleuthkitJNI.runAddImgNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI$CaseDbHandle$AddImageProcess.run(SleuthkitJNI.java:586)
+	org.sleuthkit.autopsy.casemodule.AddImageTask.runAddImageProcess(AddImageTask.java:167)
+	org.sleuthkit.autopsy.casemodule.AddImageTask.run(AddImageTask.java:117)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-02-20 20:56:32.122 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Data source received in streaming mode ingest job (data source = 2020JimmyWilson.E01, data source object ID = 1, job ID = 0)
+2026-02-20 20:56:32.13 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:56:32.171 org.sleuthkit.autopsy.casemodule.AddImageWizardAddingProgressPanel lambda$dataSourceProcessorDone$1
+WARNING: DatasourceID: 73b92866-db52-46d3-a1c0-5141988d38af Error Message: Errors occurred while ingesting image 
+1. Cannot determine file system type (Sector offset: 34, Partition Type: Microsoft reserved partition) 
+
+2026-02-20 20:56:33.678 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SAM
+2026-02-20 20:56:33.679 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SAM-regripper-9106-full.txt
+2026-02-20 20:56:34.354 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\NTUSER.DAT
+2026-02-20 20:56:34.354 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\NTUSER.DAT-regripper-7985-autopsy.txt
+2026-02-20 20:56:34.851 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\NTUSER.DAT-regripper-7985-full.txt
+2026-02-20 20:56:38.7 org.sleuthkit.autopsy.recentactivity.ExtractRegistry scanErrorLogs
+WARNING: Regripper file C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\NTUSER.DAT-regripper-7985-full.err.txt contains errors from run
+2026-02-20 20:56:38.804 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\UsrClass.dat
+2026-02-20 20:56:38.805 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\UsrClass.dat-regripper-5679-full.txt
+2026-02-20 20:56:39.37 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SYSTEM
+2026-02-20 20:56:39.37 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SYSTEM-regripper-9105-autopsy.txt
+2026-02-20 20:56:39.699 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SYSTEM-regripper-9105-full.txt
+2026-02-20 20:56:39.977 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SYSTEM
+2026-02-20 20:56:39.977 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SYSTEM-regripper-9120-autopsy.txt
+2026-02-20 20:56:40.264 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SYSTEM-regripper-9120-full.txt
+2026-02-20 20:56:44.525 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SOFTWARE
+2026-02-20 20:56:44.525 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SOFTWARE-regripper-9104-autopsy.txt
+2026-02-20 20:56:44.868 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SOFTWARE-regripper-9104-full.txt
+2026-02-20 20:56:59.918 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SOFTWARE
+2026-02-20 20:56:59.918 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SOFTWARE-regripper-9116-autopsy.txt
+2026-02-20 20:57:00.173 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SOFTWARE-regripper-9116-full.txt
+2026-02-20 20:57:14.015 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SECURITY
+2026-02-20 20:57:14.017 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SECURITY-regripper-9103-full.txt
+2026-02-20 20:57:14.309 org.sleuthkit.autopsy.recentactivity.ExtractRegistry analyzeRegistryFiles
+INFO: Windows Registry Analyzer- Now getting registry information from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\reg_0\SECURITY
+2026-02-20 20:57:14.309 org.sleuthkit.autopsy.recentactivity.ExtractRegistry ripRegistryFile
+INFO: Writing Full RegRipper results to: C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\RecentActivity\reg_0\SECURITY-regripper-9112-full.txt
+2026-02-20 20:57:14.732 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.742 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.755 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.764 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.764 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.78 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.78 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:14.875 org.sleuthkit.autopsy.recentactivity.Firefox getHistory
+INFO: FireFox Analyzer - Now getting history from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\firefox_0\places.sqlite0.db with 13 artifacts identified.
+2026-02-20 20:57:15.228 org.sleuthkit.autopsy.recentactivity.Firefox getBookmark
+INFO: FireFox Analyzer - Now getting bookmarks from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\firefox_0\places.sqlite0.db with 8 artifacts identified.
+2026-02-20 20:57:15.293 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadPreVersion24
+INFO: Didn't find any pre-version-24.0 Firefox download files.
+2026-02-20 20:57:15.395 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadVersion24
+INFO: FireFox Analyzer - Now getting downloads from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\firefox_0\places.sqlite-downloads0.db with 0 artifacts identified.
+2026-02-20 20:57:15.414 org.sleuthkit.autopsy.recentactivity.Firefox getCookie
+INFO: FireFox Analyzer - Now getting cookies from C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\firefox_0\cookies.sqlite0.db with 49 artifacts identified.
+2026-02-20 20:57:15.919 org.sleuthkit.autopsy.recentactivity.Firefox getFormsHistory
+INFO: No FireFox form history files found.
+2026-02-20 20:57:15.919 org.sleuthkit.autopsy.recentactivity.Firefox getAutofillProfiles
+INFO: Didn't find any Firefox Autofill Profiles files.
+2026-02-20 20:57:16.65 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco results path: C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\IE_0\results
+2026-02-20 20:57:16.652 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco2 home: C:\Program Files\Autopsy-4.22.1\autopsy\pasco2
+2026-02-20 20:57:16.654 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: No InternetExplorer history files found.
+2026-02-20 20:57:16.905 org.sleuthkit.autopsy.recentactivity.ExtractEdge executeDumper
+INFO: Writing ESEDatabaseViewer results to: C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\Edge_0\5695
+2026-02-20 20:57:18.593 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:31)
+2026-02-20 20:57:18.595 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:08)
+2026-02-20 20:57:18.595 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:32)
+2026-02-20 20:57:18.595 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:08)
+2026-02-20 20:57:18.601 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:04)
+2026-02-20 20:57:18.606 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:05)
+2026-02-20 20:57:18.608 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:26:30)
+2026-02-20 20:57:18.608 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:26:40)
+2026-02-20 20:57:18.608 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:26:30)
+2026-02-20 20:57:18.608 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (16-02-14 21:03:44)
+2026-02-20 20:57:18.618 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:00:06)
+2026-02-20 20:57:18.62 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.622 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:57:20)
+2026-02-20 20:57:18.624 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:00:03)
+2026-02-20 20:57:18.624 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:03:09)
+2026-02-20 20:57:18.624 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:06:12)
+2026-02-20 20:57:18.632 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:07:08)
+2026-02-20 20:57:18.632 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.636 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:09:37)
+2026-02-20 20:57:18.64 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (16-02-14 21:03:44)
+2026-02-20 20:57:18.64 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:12:27)
+2026-02-20 20:57:18.646 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:35)
+2026-02-20 20:57:18.646 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:05)
+2026-02-20 20:57:18.652 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.652 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (16-02-14 21:03:44)
+2026-02-20 20:57:18.658 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (16-02-14 20:39:40)
+2026-02-20 20:57:18.658 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (16-02-14 20:43:38)
+2026-02-20 20:57:18.662 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (16-02-14 20:53:55)
+2026-02-20 20:57:18.662 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (19-02-14 13:37:01)
+2026-02-20 20:57:18.667 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (19-02-14 13:49:21)
+2026-02-20 20:57:18.672 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:31)
+2026-02-20 20:57:18.674 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:45)
+2026-02-20 20:57:18.677 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:32)
+2026-02-20 20:57:18.677 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:30:09)
+2026-02-20 20:57:18.681 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:39)
+2026-02-20 20:57:18.685 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:39)
+2026-02-20 20:57:18.69 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:43)
+2026-02-20 20:57:18.692 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:51:59)
+2026-02-20 20:57:18.697 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:33)
+2026-02-20 20:57:18.7 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:31)
+2026-02-20 20:57:18.702 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:31)
+2026-02-20 20:57:18.703 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:02)
+2026-02-20 20:57:18.703 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:33)
+2026-02-20 20:57:18.709 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:03)
+2026-02-20 20:57:18.709 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:45)
+2026-02-20 20:57:18.715 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:45)
+2026-02-20 20:57:18.715 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:07)
+2026-02-20 20:57:18.715 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:04)
+2026-02-20 20:57:18.715 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:04)
+2026-02-20 20:57:18.726 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:52:05)
+2026-02-20 20:57:18.731 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:26:30)
+2026-02-20 20:57:18.731 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:26:30)
+2026-02-20 20:57:18.735 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:54:03)
+2026-02-20 20:57:18.735 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:02:35)
+2026-02-20 20:57:18.739 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:57:01)
+2026-02-20 20:57:18.741 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 14:57:10)
+2026-02-20 20:57:18.745 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:03:07)
+2026-02-20 20:57:18.747 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:02:59)
+2026-02-20 20:57:18.747 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:03:00)
+2026-02-20 20:57:18.752 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:03:00)
+2026-02-20 20:57:18.754 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:06:11)
+2026-02-20 20:57:18.754 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:06:12)
+2026-02-20 20:57:18.757 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:06:13)
+2026-02-20 20:57:18.757 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:07:07)
+2026-02-20 20:57:18.764 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:07:52)
+2026-02-20 20:57:18.764 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:07:57)
+2026-02-20 20:57:18.768 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:09:36)
+2026-02-20 20:57:18.768 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:13:19)
+2026-02-20 20:57:18.768 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:37)
+2026-02-20 20:57:18.775 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:37)
+2026-02-20 20:57:18.779 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:13:19)
+2026-02-20 20:57:18.779 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:12:27)
+2026-02-20 20:57:18.783 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:12:27)
+2026-02-20 20:57:18.783 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:12:31)
+2026-02-20 20:57:18.783 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:35)
+2026-02-20 20:57:18.783 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:14:39)
+2026-02-20 20:57:18.795 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:38)
+2026-02-20 20:57:18.797 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:41)
+2026-02-20 20:57:18.801 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:41)
+2026-02-20 20:57:18.801 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:20)
+2026-02-20 20:57:18.801 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:42)
+2026-02-20 20:57:18.81 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:42)
+2026-02-20 20:57:18.81 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:42)
+2026-02-20 20:57:18.81 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:42)
+2026-02-20 20:57:18.81 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:43)
+2026-02-20 20:57:18.82 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:44)
+2026-02-20 20:57:18.82 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:44)
+2026-02-20 20:57:18.824 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:44)
+2026-02-20 20:57:18.826 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:44)
+2026-02-20 20:57:18.826 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:45)
+2026-02-20 20:57:18.826 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:45)
+2026-02-20 20:57:18.826 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:45)
+2026-02-20 20:57:18.826 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:15:45)
+2026-02-20 20:57:18.826 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:38)
+2026-02-20 20:57:18.841 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:04)
+2026-02-20 20:57:18.841 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:02)
+2026-02-20 20:57:18.841 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:03)
+2026-02-20 20:57:18.841 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.841 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.841 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.857 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:21)
+2026-02-20 20:57:18.86 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:29)
+2026-02-20 20:57:18.862 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:32)
+2026-02-20 20:57:18.862 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:33)
+2026-02-20 20:57:18.87 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:33)
+2026-02-20 20:57:18.872 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:33)
+2026-02-20 20:57:18.873 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:33)
+2026-02-20 20:57:18.873 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:18:34)
+2026-02-20 20:57:18.873 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:24:04)
+2026-02-20 20:57:18.882 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:51)
+2026-02-20 20:57:18.882 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:51)
+2026-02-20 20:57:18.888 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:51)
+2026-02-20 20:57:18.89 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:52)
+2026-02-20 20:57:18.89 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:52)
+2026-02-20 20:57:18.89 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:53)
+2026-02-20 20:57:18.896 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:53)
+2026-02-20 20:57:18.896 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:23:57)
+2026-02-20 20:57:18.896 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (10-02-14 15:24:05)
+2026-02-20 20:57:18.896 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:26:46)
+2026-02-20 20:57:18.904 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:30:11)
+2026-02-20 20:57:18.907 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:28:44)
+2026-02-20 20:57:18.909 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:29:59)
+2026-02-20 20:57:18.914 org.sleuthkit.autopsy.recentactivity.ExtractEdge parseTimestamp
+WARNING: Timestamp could not be parsed (11-02-14 13:30:09)
+2026-02-20 20:57:18.928 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Processing 151 blackboard artifacts.
+2026-02-20 20:57:19.125 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Extracted 17 queries from the blackboard
+2026-02-20 20:57:19.125 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer process
+INFO: Search Engine stats: 
+Google : 6
+Yahoo : 2
+Twitter : 0
+LinkedIn : 0
+Facebook : 0
+Bing : 9
+Baidu : 0
+Sogou : 0
+Soso : 0
+Youdao : 0
+Yandex : 0
+Biglobe : 0
+Linkestan : 0
+Parseek : 0
+Parset : 0
+Amazon : 0
+DuckDuckGo : 0
+Youtube : 0
+Reddit : 0
+CCSearch : 0
+Swisscows : 0
+GIbiru : 0
+Wiki : 0
+Cutestat : 0
+Givewater : 0
+Ekoru : 0
+Ecosia : 0
+Slideshare : 0
+Wikipedia : 0
+Wiki : 0
+
+2026-02-20 20:57:19.125 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType extractDomainRoles
+INFO: Processing 136 blackboard artifacts.
+2026-02-20 20:57:19.156 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType$RoleProcessor createArtifacts
+INFO: Didn't find any web accounts.
+2026-02-20 20:57:20.169 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Processing 292 blackboard artifacts.
+2026-02-20 20:57:20.353 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Extracted 5 distinct messaging domain(s) from the blackboard.  Of the 123 artifact(s) with valid hosts, 13 url(s) contained messaging domain suffix.
+2026-02-20 20:57:20.353 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:20.353 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:57:23.641 AndroidIngestModule process
+INFO: running 22 analyzers
+2026-02-20 20:57:24.125 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:24.125 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:57:24.956 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:24.956 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:57:24.956 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Looking for virtual machine files in data source 2020JimmyWilson.E01
+2026-02-20 20:57:24.999 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Saving virtual machine file SYSTEM.vhd to disk
+2026-02-20 20:57:25.285 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Finished saving virtual machine files to disk
+2026-02-20 20:57:25.285 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Ingesting virtual machine file SYSTEM.vhd in folder C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\Virtual Machine Extractor\2020JimmyWilson.E01_1_2026_02_20_20_56_29\1
+2026-02-20 20:57:26.792 org.sleuthkit.autopsy.casemodule.AddImageTask runAddImageProcess
+WARNING: Non-critical error occurred adding image C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\Virtual Machine Extractor\2020JimmyWilson.E01_1_2026_02_20_20_56_29\1\SYSTEM.vhd
+org.sleuthkit.datamodel.TskDataException: Errors occurred while ingesting image 
+1. Cannot determine file system type (Sector offset: 34, Partition Type: Microsoft reserved partition) 
+
+	org.sleuthkit.datamodel.SleuthkitJNI.runAddImgNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI$CaseDbHandle$AddImageProcess.run(SleuthkitJNI.java:586)
+	org.sleuthkit.autopsy.casemodule.AddImageTask.runAddImageProcess(AddImageTask.java:167)
+	org.sleuthkit.autopsy.casemodule.AddImageTask.run(AddImageTask.java:117)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-02-20 20:57:26.808 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule$AddDataSourceCallback done
+WARNING: Data source processor error for virtual machine file C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1\ModuleOutput\Virtual Machine Extractor\2020JimmyWilson.E01_1_2026_02_20_20_56_29\1\SYSTEM.vhd: Errors occurred while ingesting image 
+1. Cannot determine file system type (Sector offset: 34, Partition Type: Microsoft reserved partition) 
+
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Cyber Triage Malware Scanner, version = 1.0.0
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Central Repository, version = 4.22.1
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Data Source Integrity, version = 4.22.1
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = DJI Drone Analyzer, version = 4.22.1
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Embedded File Extractor, version = 4.22.1
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Encryption Detection, version = 4.22.1
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Extension Mismatch Detector, version = 4.22.1
+2026-02-20 20:57:26.815 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = File Type Identification, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Hash Lookup, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Interesting Files Identifier, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Android Analyzer (aLEAPP), version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = iOS Analyzer (iLEAPP), version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = PhotoRec Carver, version = 7.0
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Picture Analyzer, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Plaso, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Virtual Machine Extractor, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = YARA Analyzer, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Keyword Search, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Email Parser, version = 4.22.1
+2026-02-20 20:57:26.818 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Recent Activity, version = 4.22.1
+2026-02-20 20:57:26.856 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = GPX Parser, version = 1.2
+2026-02-20 20:57:26.856 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = Android Analyzer, version = 4.22.1
+2026-02-20 20:57:26.903 org.sleuthkit.autopsy.ingest.IngestManager startIngestJob
+INFO: Starting ingest job 1 at 1771601246903
+2026-02-20 20:57:26.916 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer loadConfigFile
+INFO: Load successful
+2026-02-20 20:57:27.388 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-02-20 20:57:27.431 org.sleuthkit.autopsy.modules.yara.YaraIngestModule startUp
+INFO: YARA ingest module: No rule set was selected for this ingest job.
+2026-02-20 20:57:27.677 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Starting ingest job in file batch mode (data source = SYSTEM.vhd, data source object ID = 12932, job ID = 1)
+2026-02-20 20:57:27.775 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: VMExtractorIngestModule completed processing of data source 2020JimmyWilson.E01
+2026-02-20 20:57:27.775 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:27.775 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:57:34.838 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:34.838 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:57:34.866 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:34.866 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of 2020JimmyWilson.E01 starting
+2026-02-20 20:57:44.324 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of 2020JimmyWilson.E01 finished
+2026-02-20 20:57:44.324 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of SYSTEM.vhd starting
+2026-02-20 20:57:44.332 org.sleuthkit.autopsy.recentactivity.RecentDocumentsByLnk getRecentDocuments
+INFO: Didn't find any recent files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getHistory
+INFO: No FireFox history files found.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getBookmark
+INFO: Didn't find any firefox bookmark files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadPreVersion24
+INFO: Didn't find any pre-version-24.0 Firefox download files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadVersion24
+INFO: Didn't find any version-24.0 Firefox download files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getCookie
+INFO: Didn't find any Firefox cookie files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getFormsHistory
+INFO: No FireFox form history files found.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.Firefox getAutofillProfiles
+INFO: Didn't find any Firefox Autofill Profiles files.
+2026-02-20 20:57:44.385 org.sleuthkit.autopsy.recentactivity.ExtractIE getBookmark
+INFO: Didn't find any IE bookmark files.
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.ExtractIE getCookie
+INFO: Didn't find any IE cookies files.
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco results path: C:\Users\Parshwa\AppData\Local\Temp\Autopsy\activity1_20260220_204601\Temp\RecentActivity\IE_1\results
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco2 home: C:\Program Files\Autopsy-4.22.1\autopsy\pasco2
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: No InternetExplorer history files found.
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Processing 0 blackboard artifacts.
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Extracted 0 queries from the blackboard
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer process
+INFO: Search Engine stats: 
+Google : 0
+Yahoo : 0
+Twitter : 0
+LinkedIn : 0
+Facebook : 0
+Bing : 0
+Baidu : 0
+Sogou : 0
+Soso : 0
+Youdao : 0
+Yandex : 0
+Biglobe : 0
+Linkestan : 0
+Parseek : 0
+Parset : 0
+Amazon : 0
+DuckDuckGo : 0
+Youtube : 0
+Reddit : 0
+CCSearch : 0
+Swisscows : 0
+GIbiru : 0
+Wiki : 0
+Cutestat : 0
+Givewater : 0
+Ekoru : 0
+Ecosia : 0
+Slideshare : 0
+Wikipedia : 0
+Wiki : 0
+
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType extractDomainRoles
+INFO: Processing 0 blackboard artifacts.
+2026-02-20 20:57:44.394 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType$RoleProcessor createArtifacts
+INFO: Didn't find any web accounts.
+2026-02-20 20:57:44.662 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Processing 0 blackboard artifacts.
+2026-02-20 20:57:44.662 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Extracted 0 distinct messaging domain(s) from the blackboard.  Of the 0 artifact(s) with valid hosts, 0 url(s) contained messaging domain suffix.
+2026-02-20 20:57:44.662 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of SYSTEM.vhd finished
+2026-02-20 20:57:44.662 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of SYSTEM.vhd starting
+2026-02-20 20:57:44.662 AndroidIngestModule process
+INFO: running 22 analyzers
+2026-02-20 20:57:44.694 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of SYSTEM.vhd finished
+2026-02-20 20:57:44.694 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of SYSTEM.vhd starting
+2026-02-20 20:57:45.611 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of SYSTEM.vhd finished
+2026-02-20 20:57:45.611 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of SYSTEM.vhd starting
+2026-02-20 20:57:45.611 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Looking for virtual machine files in data source SYSTEM.vhd
+2026-02-20 20:57:45.627 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: No virtual machine files found in data source SYSTEM.vhd
+2026-02-20 20:57:45.627 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of SYSTEM.vhd finished
+2026-02-20 20:57:45.627 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of SYSTEM.vhd starting
+2026-02-20 20:57:49.882 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of SYSTEM.vhd finished
+2026-02-20 20:57:49.882 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of SYSTEM.vhd starting
+2026-02-20 20:57:49.884 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of SYSTEM.vhd finished
+2026-02-20 20:57:49.884 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of SYSTEM.vhd starting
+2026-02-20 20:57:56.665 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of SYSTEM.vhd finished
+2026-02-20 20:59:53.499 org.sleuthkit.autopsy.textextractors.TikaTextExtractor getReader
+WARNING: Error with file [id=7921] name that need addresses.xls, see Tika log for details...
+2026-02-20 21:01:16.429 org.sleuthkit.autopsy.ingest.IngestJobExecutor logErrorMessage
+SEVERE: Keyword Search experienced an error during analysis while processing file System.Drawing.ni.dll (object ID = 11365) (data source = 2020JimmyWilson.E01, data source object ID = 1, ingest job ID = 0)
+java.nio.charset.CoderMalfunctionError: java.lang.ArrayIndexOutOfBoundsException: Index -87 out of bounds for length 128
+	java.base/java.nio.charset.CharsetDecoder.decode(CharsetDecoder.java:587)
+	java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:305)
+	java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:188)
+	java.base/java.io.InputStreamReader.read(InputStreamReader.java:177)
+	com.google.common.io.MultiReader.read(MultiReader.java:59)
+	java.base/java.io.BufferedReader.fill(BufferedReader.java:162)
+	java.base/java.io.BufferedReader.read1(BufferedReader.java:213)
+	java.base/java.io.BufferedReader.read(BufferedReader.java:290)
+	java.base/java.io.FilterReader.read(FilterReader.java:73)
+	java.base/java.io.PushbackReader.read(PushbackReader.java:116)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readHelper(Chunker.java:277)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readBaseChunk(Chunker.java:245)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.next(Chunker.java:214)
+	org.sleuthkit.autopsy.keywordsearch.Ingester.search(Ingester.java:231)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.extractTextAndSearch(KeywordSearchIngestModule.java:639)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.searchFile(KeywordSearchIngestModule.java:901)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.process(KeywordSearchIngestModule.java:456)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:208)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:182)
+	org.sleuthkit.autopsy.ingest.IngestPipeline.performTask(IngestPipeline.java:217)
+	org.sleuthkit.autopsy.ingest.IngestJobExecutor.execute(IngestJobExecutor.java:619)
+	org.sleuthkit.autopsy.ingest.FileIngestTask.execute(FileIngestTask.java:94)
+	org.sleuthkit.autopsy.ingest.IngestManager$ExecuteIngestJobTasksTask.run(IngestManager.java:1124)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+java.lang.ArrayIndexOutOfBoundsException: Index -87 out of bounds for length 128
+	java.base/java.nio.charset.CharsetDecoder.decode(CharsetDecoder.java:587)
+	java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:305)
+	java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:188)
+	java.base/java.io.InputStreamReader.read(InputStreamReader.java:177)
+	com.google.common.io.MultiReader.read(MultiReader.java:59)
+	java.base/java.io.BufferedReader.fill(BufferedReader.java:162)
+	java.base/java.io.BufferedReader.read1(BufferedReader.java:213)
+	java.base/java.io.BufferedReader.read(BufferedReader.java:290)
+	java.base/java.io.FilterReader.read(FilterReader.java:73)
+	java.base/java.io.PushbackReader.read(PushbackReader.java:116)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readHelper(Chunker.java:277)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readBaseChunk(Chunker.java:245)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.next(Chunker.java:214)
+	org.sleuthkit.autopsy.keywordsearch.Ingester.search(Ingester.java:231)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.extractTextAndSearch(KeywordSearchIngestModule.java:639)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.searchFile(KeywordSearchIngestModule.java:901)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.process(KeywordSearchIngestModule.java:456)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:208)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:182)
+	org.sleuthkit.autopsy.ingest.IngestPipeline.performTask(IngestPipeline.java:217)
+	org.sleuthkit.autopsy.ingest.IngestJobExecutor.execute(IngestJobExecutor.java:619)
+	org.sleuthkit.autopsy.ingest.FileIngestTask.execute(FileIngestTask.java:94)
+	org.sleuthkit.autopsy.ingest.IngestManager$ExecuteIngestJobTasksTask.run(IngestManager.java:1124)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-02-20 21:01:16.755 org.sleuthkit.autopsy.ingest.IngestJobExecutor logErrorMessage
+SEVERE: Keyword Search experienced an error during analysis while processing file PresentationUI.ni.dll (object ID = 11372) (data source = 2020JimmyWilson.E01, data source object ID = 1, ingest job ID = 0)
+java.nio.charset.CoderMalfunctionError: java.lang.ArrayIndexOutOfBoundsException
+	java.base/java.nio.charset.CharsetDecoder.decode(CharsetDecoder.java:587)
+	java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:305)
+	java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:188)
+	java.base/java.io.InputStreamReader.read(InputStreamReader.java:177)
+	com.google.common.io.MultiReader.read(MultiReader.java:59)
+	java.base/java.io.BufferedReader.fill(BufferedReader.java:162)
+	java.base/java.io.BufferedReader.read1(BufferedReader.java:213)
+	java.base/java.io.BufferedReader.read(BufferedReader.java:290)
+	java.base/java.io.FilterReader.read(FilterReader.java:73)
+	java.base/java.io.PushbackReader.read(PushbackReader.java:116)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readHelper(Chunker.java:277)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readBaseChunk(Chunker.java:245)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.next(Chunker.java:214)
+	org.sleuthkit.autopsy.keywordsearch.Ingester.search(Ingester.java:231)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.extractTextAndSearch(KeywordSearchIngestModule.java:639)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.searchFile(KeywordSearchIngestModule.java:901)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.process(KeywordSearchIngestModule.java:456)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:208)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:182)
+	org.sleuthkit.autopsy.ingest.IngestPipeline.performTask(IngestPipeline.java:217)
+	org.sleuthkit.autopsy.ingest.IngestJobExecutor.execute(IngestJobExecutor.java:619)
+	org.sleuthkit.autopsy.ingest.FileIngestTask.execute(FileIngestTask.java:94)
+	org.sleuthkit.autopsy.ingest.IngestManager$ExecuteIngestJobTasksTask.run(IngestManager.java:1124)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+java.lang.ArrayIndexOutOfBoundsException
+	java.base/java.nio.charset.CharsetDecoder.decode(CharsetDecoder.java:587)
+	java.base/sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:305)
+	java.base/sun.nio.cs.StreamDecoder.read(StreamDecoder.java:188)
+	java.base/java.io.InputStreamReader.read(InputStreamReader.java:177)
+	com.google.common.io.MultiReader.read(MultiReader.java:59)
+	java.base/java.io.BufferedReader.fill(BufferedReader.java:162)
+	java.base/java.io.BufferedReader.read1(BufferedReader.java:213)
+	java.base/java.io.BufferedReader.read(BufferedReader.java:290)
+	java.base/java.io.FilterReader.read(FilterReader.java:73)
+	java.base/java.io.PushbackReader.read(PushbackReader.java:116)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readHelper(Chunker.java:277)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.readBaseChunk(Chunker.java:245)
+	org.sleuthkit.autopsy.keywordsearch.Chunker.next(Chunker.java:214)
+	org.sleuthkit.autopsy.keywordsearch.Ingester.search(Ingester.java:231)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.extractTextAndSearch(KeywordSearchIngestModule.java:639)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.searchFile(KeywordSearchIngestModule.java:901)
+	org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule.process(KeywordSearchIngestModule.java:456)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:208)
+	org.sleuthkit.autopsy.ingest.FileIngestPipeline$FileIngestPipelineModule.process(FileIngestPipeline.java:182)
+	org.sleuthkit.autopsy.ingest.IngestPipeline.performTask(IngestPipeline.java:217)
+	org.sleuthkit.autopsy.ingest.IngestJobExecutor.execute(IngestJobExecutor.java:619)
+	org.sleuthkit.autopsy.ingest.FileIngestTask.execute(FileIngestTask.java:94)
+	org.sleuthkit.autopsy.ingest.IngestManager$ExecuteIngestJobTasksTask.run(IngestManager.java:1124)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-02-20 21:01:51.249 org.sleuthkit.autopsy.textextractors.TikaTextExtractor getReader
+WARNING: Error with file [id=12086] BDATunePIA.ni.dll, see Tika log for details...
+2026-02-20 21:02:24.819 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 0 of ingest job (data source = 2020JimmyWilson.E01, data source object ID = 1, job ID = 0)
+2026-02-20 21:02:24.828 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Keyword search ingest module instance 0 shutting down
+2026-02-20 21:02:24.844 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Keyword search ingest module instance 1 shutting down
+2026-02-20 21:02:29.312 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Indexed files count: 11,319
+2026-02-20 21:02:29.315 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Indexed file chunks count: 16,095
+2026-02-20 21:02:29.318 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule postIndexSummary
+INFO: Keyword Indexing Completed: <table border=0><tr><td>Files with known types</td><td>996</td></tr><tr><td>Files with general strings extracted</td><td>7382</td></tr><tr><td>Metadata only was indexed</td><td>1976</td></tr><tr><td>Error (indexer)</td><td>0</td></tr><tr><td>Error (text extraction)</td><td>0</td></tr><tr><td>Error (I/O)</td><td>0</td></tr></table>
+2026-02-20 21:02:29.808 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Scheduling ingest tasks for tier 1 of ingest job (data source = 2020JimmyWilson.E01, data source object ID = 1, job ID = 0)
+2026-02-20 21:02:29.808 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of 2020JimmyWilson.E01 starting
+2026-02-20 21:02:29.819 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Total chunks = 27,200
+2026-02-20 21:02:29.819 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Starting hash verification of 2020JimmyWilson.E01
+2026-02-20 21:02:35.382 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from 2020JimmyWilson.E01: b267fb0cd94645425eee00258d3a9b58
+2026-02-20 21:02:35.382 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from 2020JimmyWilson.E01: a1102c70a50768b588225fdcad6efa5d5d57341b
+2026-02-20 21:02:35.383 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of 2020JimmyWilson.E01 finished
+2026-02-20 21:02:35.383 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 1 of ingest job (data source = 2020JimmyWilson.E01, data source object ID = 1, job ID = 0)
+2026-02-20 21:02:35.384 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for ingest job (data source = 2020JimmyWilson.E01, data source object ID = 1, job ID = 0)
+2026-02-20 21:02:35.387 org.sleuthkit.autopsy.ingest.IngestManager finishIngestJob
+INFO: Ingest job 0 completed at 1771601555387
+2026-02-20 21:03:13.22 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 0 of ingest job (data source = SYSTEM.vhd, data source object ID = 12932, job ID = 1)
+2026-02-20 21:03:13.22 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Keyword search ingest module instance 2 shutting down
+2026-02-20 21:03:13.236 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Keyword search ingest module instance 3 shutting down
+2026-02-20 21:03:14.38 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Indexed files count: 12,276
+2026-02-20 21:03:14.38 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Indexed file chunks count: 17,326
+2026-02-20 21:03:14.38 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule postIndexSummary
+INFO: Keyword Indexing Completed: <table border=0><tr><td>Files with known types</td><td>169</td></tr><tr><td>Files with general strings extracted</td><td>862</td></tr><tr><td>Metadata only was indexed</td><td>56</td></tr><tr><td>Error (indexer)</td><td>0</td></tr><tr><td>Error (text extraction)</td><td>0</td></tr><tr><td>Error (I/O)</td><td>0</td></tr></table>
+2026-02-20 21:03:14.759 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Scheduling ingest tasks for tier 1 of ingest job (data source = SYSTEM.vhd, data source object ID = 12932, job ID = 1)
+2026-02-20 21:03:14.759 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of SYSTEM.vhd starting
+2026-02-20 21:03:14.759 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Total chunks = 65,536
+2026-02-20 21:03:14.759 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Starting hash calculation for SYSTEM.vhd
+2026-02-20 21:03:23.185 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from SYSTEM.vhd: f06db02cebc9b6d355ab987e4558a4d2
+2026-02-20 21:03:23.185 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from SYSTEM.vhd: 81c697acd6e6dc1e7879cd704d7faa90bd8ad424
+2026-02-20 21:03:23.185 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from SYSTEM.vhd: 42ae43c8f65666f6f9333aad61cddb881177241eaded85002dda0fa1c8ccef5e
+2026-02-20 21:03:23.199 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of SYSTEM.vhd finished
+2026-02-20 21:03:23.199 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 1 of ingest job (data source = SYSTEM.vhd, data source object ID = 12932, job ID = 1)
+2026-02-20 21:03:23.199 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for ingest job (data source = SYSTEM.vhd, data source object ID = 12932, job ID = 1)
+2026-02-20 21:03:23.2 org.sleuthkit.autopsy.ingest.IngestManager finishIngestJob
+INFO: Ingest job 1 completed at 1771601603200
+2026-02-20 21:07:50.183 org.sleuthkit.autopsy.report.ReportBranding getReportTitle
+INFO: Using default report branding for report title
+2026-02-20 21:08:05.835 org.sleuthkit.autopsy.report.ReportBranding getReportFooter
+INFO: Using default report branding for report footer
+2026-02-20 21:08:06.35 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Accounts: Email
+2026-02-20 21:08:06.352 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Data Source Usage
+2026-02-20 21:08:06.353 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+WARNING: useDataTypeIcon: unhandled artifact type = Data Source Usage
+2026-02-20 21:08:06.364 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = E-Mail Messages
+2026-02-20 21:08:06.365 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = EXIF Metadata
+2026-02-20 21:08:06.367 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Encryption Suspected
+2026-02-20 21:08:06.369 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Extension Mismatch Detected
+2026-02-20 21:08:06.37 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Installed Programs
+2026-02-20 21:08:06.372 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Keyword Hits
+2026-02-20 21:08:06.374 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Metadata
+2026-02-20 21:08:06.375 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Operating System Information
+2026-02-20 21:08:06.376 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Recent Documents
+2026-02-20 21:08:06.378 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Recycle Bin
+2026-02-20 21:08:06.379 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Run Programs
+2026-02-20 21:08:06.38 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Shell Bags
+2026-02-20 21:08:06.381 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Tagged Files
+2026-02-20 21:08:06.383 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Tagged Images
+2026-02-20 21:08:06.384 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Tagged Results
+2026-02-20 21:08:06.385 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = USB Device Attached
+2026-02-20 21:08:06.386 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = User Content Suspected
+2026-02-20 21:08:06.388 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Web Bookmarks
+2026-02-20 21:08:06.389 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Web Categories
+2026-02-20 21:08:06.391 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Web Cookies
+2026-02-20 21:08:06.392 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Web History
+2026-02-20 21:08:06.394 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Web Search
+2026-02-20 21:18:07.304 org.sleuthkit.autopsy.casemodule.Case closeCurrentCase
+INFO: Closing current case Activity1 (activity1_20260220_204601) in C:\Users\Parshwa\Desktop\SEM 8\CF\22510064_CF_A2\Activity1
+2026-02-20 21:18:09.368 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Shutting down image gallery controller for case Activity1 (activity1_20260220_204601)
+2026-02-20 21:18:09.372 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB close
+INFO: Closing the drawable.db
+2026-02-20 21:18:09.373 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Completed shut down of image gallery controller for case Activity1 (activity1_20260220_204601)
